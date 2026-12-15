@@ -1,0 +1,62 @@
+{
+  "spec_version": "2.0",
+  "screen_id": "scr_show_t9brwuos2t",
+  "screen_name": "show_customers",
+  "ui_class": "QUERY_ACTION",
+  "system": "sql_test_system_17",
+  "regions": [
+    {
+      "region_id": "region_1",
+      "name": "Region_1",
+      "sequence": 1,
+      "layout": "stack",
+      "data_intent": {
+        "intent_id": "get_dhq_customers",
+        "system": "sql_test_system_17"
+      },
+      "tiles": [
+        {
+          "tile_id": "tile_filter",
+          "tile_type": "FILTER",
+          "sequence": 1,
+          "filter_spec": {
+            "layout": "auto",
+            "filters": []
+          }
+        },
+        {
+          "tile_id": "tile_grid",
+          "tile_type": "GRID",
+          "sequence": 2,
+          "grid_spec": {
+            "columns": [],
+            "pagination": {
+              "enabled": true,
+              "page_size": 20,
+              "mode": "client"
+            },
+            "selection": {
+              "enabled": true,
+              "mode": "multiple"
+            },
+            "sorting": {
+              "enabled": true
+            }
+          }
+        },
+        {
+          "tile_id": "tile_actions",
+          "tile_type": "ACTION_BAR",
+          "sequence": 3,
+          "action_bar": {
+            "position": "top",
+            "actions": []
+          }
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-12-15T09:50:31.567Z",
+  "updated_at": "2026-12-15T09:50:31.567Z",
+  "description": "test"
+}

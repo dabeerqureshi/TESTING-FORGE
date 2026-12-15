@@ -1,0 +1,111 @@
+{
+  "spec_version": "2.0",
+  "screen_id": "scr_show_employees_unwx50m2c4",
+  "screen_name": "show employees",
+  "ui_class": "QUERY_ACTION",
+  "system": "",
+  "regions": [
+    {
+      "region_id": "region_1",
+      "name": "Region_1",
+      "sequence": 1,
+      "layout": "stack",
+      "tiles": [
+        {
+          "tile_id": "tile_filter",
+          "tile_type": "FILTER",
+          "sequence": 1,
+          "filter_spec": {
+            "layout": "auto",
+            "filters": []
+          }
+        },
+        {
+          "tile_id": "tile_grid",
+          "tile_type": "GRID",
+          "sequence": 2,
+          "grid_spec": {
+            "columns": [
+              {
+                "column_id": "col_id",
+                "source_field": "id",
+                "sequence": 1,
+                "visible": true
+              },
+              {
+                "column_id": "col_name",
+                "source_field": "name",
+                "sequence": 2,
+                "visible": true
+              },
+              {
+                "column_id": "col_email",
+                "source_field": "email",
+                "sequence": 3,
+                "visible": true
+              },
+              {
+                "column_id": "col_department",
+                "source_field": "department",
+                "sequence": 4,
+                "visible": true
+              },
+              {
+                "column_id": "col_salary",
+                "source_field": "salary",
+                "sequence": 5,
+                "visible": true
+              },
+              {
+                "column_id": "col_created_at",
+                "source_field": "created_at",
+                "sequence": 6,
+                "visible": true
+              }
+            ],
+            "pagination": {
+              "enabled": true,
+              "page_size": 20,
+              "mode": "client"
+            },
+            "selection": {
+              "enabled": true,
+              "mode": "multiple"
+            },
+            "sorting": {
+              "enabled": true
+            }
+          }
+        },
+        {
+          "tile_id": "tile_actions",
+          "tile_type": "ACTION_BAR",
+          "sequence": 3,
+          "action_bar": {
+            "position": "top",
+            "actions": []
+          }
+        }
+      ],
+      "data_script": {
+        "script_path": "/screens/scripts/scr_show_employees_unwx50m2c4.load.py",
+        "required_vendors": [
+          "sql_test_system_17"
+        ],
+        "param_names": [],
+        "source_hash": "c7bb5ae6a073809f5f3c02a9ed5377795e87d61b67ace62ef586c6115238b658",
+        "discovered_columns": [
+          "id",
+          "name",
+          "email",
+          "department",
+          "salary",
+          "created_at"
+        ],
+        "discovered_at": "2026-12-15T09:51:56.358Z"
+      }
+    }
+  ],
+  "created_at": "2026-12-15T09:51:19.185Z",
+  "updated_at": "2026-12-15T09:52:02.263Z"
+}
