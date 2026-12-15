@@ -1,0 +1,5 @@
+{
+  "ScriptEngine": "sql",
+  "Authtype": "OAuth2.0",
+  "GrantType": "password"
+}

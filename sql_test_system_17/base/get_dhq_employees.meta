@@ -1,0 +1,15 @@
+{
+  "Name": "get_dhq_employees",
+  "Description": "test",
+  "Documentation": "",
+  "Active": true,
+  "Arguments": [],
+  "Response": [],
+  "Tags": {
+    "Category": [
+      "SmartChat"
+    ],
+    "Subcategory": [],
+    "Topic": []
+  }
+}

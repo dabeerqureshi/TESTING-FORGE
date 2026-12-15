@@ -1,0 +1,11 @@
+{
+  "Category": [
+    {
+      "name": "SmartChat",
+      "description": "AI Chatbot app",
+      "active": true
+    }
+  ],
+  "Subcategory": [],
+  "Topic": []
+}
